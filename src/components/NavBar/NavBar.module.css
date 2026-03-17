@@ -1,0 +1,13 @@
+.nav {
+    background: white;
+    border-bottom: 1px solid #eaeaea;
+  }
+  
+  .nav a {
+    font-weight: 500;
+    color: #102851;
+  }
+  
+  .nav a:hover {
+    color: #2aa7ff;
+  }
